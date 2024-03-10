@@ -1,12 +1,13 @@
-# <img src="https://www.koozali.org/images/koozali/Logo/Png/Koozali_logo_2016.png" width="25%" vertical="auto" style="vertical-align:bottom"> e-smith-runit
+# <img src="https://www.koozali.org/images/koozali/Logo/Png/Koozali_logo_2016.png" width="25%" vertical="auto" style="vertical-align:bottom"> smeserver-runit
 
-SMEServer Koozali developed git repo for e-smith-runit smeserver
+SMEServer Koozali developed git repo for smeserver-runit smeserver
 
 ## Wiki
 <br />https://wiki.koozali.org/
 
 ## Bugzilla
-Show list of outstanding bugs: [here](https://bugs.koozali.org/buglist.cgi?component=e-smith-runit&product=SME%20Server%2010.X&query_format=advanced&limit=0&bug_status=UNCONFIRMED&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&bug_status=CONFIRMED)
+Show list of outstanding bugs: [here](https://bugs.koozali.org/buglist.cgi?component=smeserver-runit&product=SME%20Server%2010.X&query_format=advanced&limit=0&bug_status=UNCONFIRMED&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&bug_status=CONFIRMED)\
+And a list of outstanding Legacy bugs: (e-smith-runit) [here](https://bugs.koozali.org/buglist.cgi?component=e-smith-runit&product=SME%20Server%2010.X&query_format=advanced&limit=0&bug_status=UNCONFIRMED&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&bug_status=CONFIRMED)
 
 ## Description
 
@@ -14,4 +15,4 @@ Show list of outstanding bugs: [here](https://bugs.koozali.org/buglist.cgi?compo
 *Once it has been checked, then this comment will be deleted*
 <br />
 
-e-smith-runit is an open source software package for Linux and Unix-like operating systems. It is a comprehensive system for managing services and daemons. It provides a comprehensive set of features for managing tasks related to system services, including starting, stopping, and monitoring them. It also allows for easy integration with other tools such as cron and logging, and supports integration with shell scripts. It runs on many different distributions, including Debian, Ubuntu, and Red Hat. It is a powerful and reliable tool for managing system services, and has been used in many high-profile environments.
+smeserver-runit is an open source software package for Linux and Unix-like operating systems. It is a comprehensive system for managing services and daemons. It provides a comprehensive set of features for managing tasks related to system services, including starting, stopping, and monitoring them. It also allows for easy integration with other tools such as cron and logging, and supports integration with shell scripts. It runs on many different distributions, including Debian, Ubuntu, and Red Hat. It is a powerful and reliable tool for managing system services, and has been used in many high-profile environments.

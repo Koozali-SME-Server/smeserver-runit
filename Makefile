@@ -1,6 +1,6 @@
-# Makefile for source rpm: e-smith-runit
+# Makefile for source rpm: smeserver-runit
 # $Id: Makefile,v 1.1 2016/02/05 17:17:58 stephdl Exp $
-NAME := e-smith-runit
+NAME := smeserver-runit
 SPECFILE = $(firstword $(wildcard *.spec))
 
 define find-makefile-common

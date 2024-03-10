@@ -1,10 +1,10 @@
 # $Id: e-smith-runit.spec,v 1.13 2021/03/19 03:01:43 jpp Exp $
 
 Summary: generic support framework for Gerrit Pape's runit package
-%define name e-smith-runit
+%define name smeserver-runit
 Name: %{name}
 %define version 2.6.0
-%define release 13
+%define release 14
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -21,6 +21,9 @@ Obsoletes: e-smith-daemontools
 Obsoletes: supervise-scripts
 
 %changelog
+* Mon Mar 11 2024 rename-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 2.6.0-14.sme
+- Rename to smeserver-runit [SME: 12359]
+
 * Wed Jul 12 2023 cvs2git.sh aka Brian Read <brianr@koozali.org> 2.6.0-13.sme
 - Roll up patches and move to git repo [SME: 12338]
 
@@ -123,6 +126,7 @@ Obsoletes: supervise-scripts
 * Fri Sep 24 2004 Charlie Brady <charlieb@e-smith.com> 0.0.1-01
 - Initial - functional replacement for e-smith-daemontools 1.7.1-09.
 
+Provides: e-smith-runit
 %description
 Provide integration of Gerrit Pape's runit package into a SysV init script
 process environment.
