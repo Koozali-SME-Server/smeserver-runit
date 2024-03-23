@@ -4,7 +4,7 @@ Summary: generic support framework for Gerrit Pape's runit package
 %define name smeserver-runit
 Name: %{name}
 %define version 11.0.0
-%define release 1
+%define release 2
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -16,13 +16,17 @@ BuildRoot: /var/tmp/%{name}-%{version}-%{release}-buildroot
 BuildRequires: smeserver-devtools
 BuildArchitectures: noarch
 Requires: runit >= 1.0.5
-Provides: e-smith-daemontools = 1.7.1-09
+Provides: smeserver-daemontools = %{version}-%{release}
+Provides: e-smith-daemontools = %{version}-%{release}
 Provides: e-smith-runit
 Obsoletes: e-smith-runit
 Obsoletes: e-smith-daemontools
 Obsoletes: supervise-scripts
 
 %changelog
+* Sat Mar 23 2024 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-2.sme
+- Provides smeserver-daemontools [SME: 12521]
+
 * Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-1.sme
 - Update Release and Version to base version and 1st release for SME11 [SME: 12518]
 
