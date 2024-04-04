@@ -29,7 +29,7 @@ symlink("../runit.service",
 		"root/usr/lib/systemd/system/$target.target.wants/runit.service")
 	or die "Can't symlink to root/usr/lib/systemd/system/$target.target.wants/runit.service: $!";
 }
-my $event="e-smith-runit-update";
+my $event="smeserver-runit-update";
 event_link("systemd-reload", $event, "89");
 event_link("systemd-default", $event, "88");
 safe_symlink("start", "root/etc/e-smith/events/$event/services2adjust/runit");
